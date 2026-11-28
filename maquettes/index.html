@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Six directions artistiques pour le site professionnel d'Alex Boud." />
+    <title>Maquettes — Alex Boud</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="studio-header">
+        <div>
+          <p class="eyebrow">MAQUETTES / 01</p>
+          <h1>Six façons de raconter<br /><em>le même savoir-faire.</em></h1>
+        </div>
+        <p class="intro">Une collection de maquettes web pour choisir une direction avant de construire votre prochain site professionnel.</p>
+      </header>
+
+      <section class="topbar" aria-label="Contrôles de la galerie">
+        <label class="select-wrap">
+          <span>Direction artistique</span>
+          <select id="mockup-select" aria-label="Choisir une maquette"></select>
+        </label>
+        <div class="view-switch" role="group" aria-label="Choisir la taille de prévisualisation">
+          <button class="view-button is-active" data-view="desktop" type="button">Desktop</button>
+          <button class="view-button" data-view="mobile" type="button">Mobile</button>
+        </div>
+        <p class="counter" id="counter">01 / 06</p>
+      </section>
+
+      <section id="preview" class="preview-area view-desktop" aria-live="polite"></section>
+
+      <footer class="gallery-footer">
+        <span>Identité, stratégie, interfaces.</span>
+        <span>Faites défiler la maquette pour explorer.</span>
+      </footer>
+    </main>
+    <script type="module" src="dist/main.js"></script>
+  </body>
+</html>
